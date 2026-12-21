@@ -1,2 +1,2 @@
-# portfolio
+# weblog
 Where I post stuff
